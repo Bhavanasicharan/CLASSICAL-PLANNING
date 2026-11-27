@@ -1,7 +1,7 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
-# NAME :  YOGESH.S
+# NAME :  B.CHARAN REDDY
 
-# Reg No : 212224230311 
+# Reg No : 212224240026
 
 # Algorithm or Steps Involved:
 <ol>
